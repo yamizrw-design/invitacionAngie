@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invitación Cumpleaños Angélica</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: 'Baloo 2', cursive;
+      background: linear-gradient(180deg,#fff1f2,#ffe4e6,#fff7ed);
+      overflow-x:hidden;
+      color:#7c2d12;
+    }
+
+    .container{
+      max-width:700px;
+      margin:30px auto;
+      background:white;
+      border-radius:30px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      border:8px solid #f59e0b;
+      position:relative;
+    }
+
+    .top{
+      background: linear-gradient(135deg,#f97316,#fb7185);
+      padding:40px 20px;
+      text-align:center;
+      color:white;
+      position:relative;
+    }
+
+    .lele{
+      font-size:70px;
+      margin-bottom:10px;
+      animation:flotar 3s infinite ease-in-out;
+    }
+
+    @keyframes flotar{
+      0%{transform:translateY(0px);}
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0px);}
+    }
+
+    h1{
+      font-size:48px;
+      line-height:1;
+    }
+
+    .subtitulo{
+      font-size:22px;
+      margin-top:10px;
+    }
+
+    .contenido{
+      padding:35px 25px;
+      text-align:center;
+    }
+
+    .mensaje{
+      font-size:24px;
+      margin-bottom:25px;
+      color:#9a3412;
+    }
+
+    .info{
+      background:#fff7ed;
+      border-radius:20px;
+      padding:25px;
+      margin-bottom:25px;
+      border:3px dashed #fb923c;
+    }
+
+    .info p{
+      font-size:22px;
+      margin:12px 0;
+    }
+
+    .destacado{
+      color:#db2777;
+      font-weight:bold;
+    }
+
+    .botones{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      margin-top:25px;
+    }
+
+    .btn{
+    display:block;
+    margin:15px auto;
+    padding:15px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    width:80%;
+    transition:0.3s;
+}
+
+.btn:hover{transform:scale(1.05);}
+
+.whatsapp{background:#25D366;}
+.maps{background:#d4af37;}
+
+    .footer{
+      background:#fb7185;
+      color:white;
+      text-align:center;
+      padding:18px;
+      font-size:20px;
+    }
+
+    .decoracion{
+      position:absolute;
+      font-size:35px;
+      opacity:0.2;
+    }
+.balloon{
+position:fixed;
+bottom:-100px;
+font-size:40px;
+animation:flotar 10s linear infinite;
+}
+@keyframes flotar{
+0%{transform:translateY(0)}
+100%{transform:translateY(-120vh)}
+}
+    .d1{ top:20px; left:20px; }
+    .d2{ top:100px; right:25px; }
+    .d3{ bottom:100px; left:15px; }
+    .d4{ bottom:50px; right:15px; }
+	
+	    .d5{ top:50px; left:50px; }
+    .d6{ top:130px; right:55px; }
+    .d7{ bottom:130px; left:45px; }
+    .d8{ bottom:80px; right:45px; }
+
+    @media(max-width:600px){
+
+      h1{
+        font-size:38px;
+      }
+
+      .mensaje{
+        font-size:20px;
+      }
+
+      .info p{
+        font-size:19px;
+      }
+
+      .btn{
+        font-size:20px;
+      }
+	  .divider{
+    width:60%;
+    height:2px;
+    margin:20px auto;
+    background:linear-gradient(to right, transparent, #c9a646, transparent);
+}
+
+    }
+
+  </style>
+</head>
+
+<body>
+<div class="balloon" style="left:10%">🌹🌷💐🌺</div>
+<div class="balloon" style="left:30%;animation-delay:3s">🌹</div>
+<div class="balloon" style="left:50%;animation-delay:6s">🌹🌷</div>
+<div class="balloon" style="left:70%;animation-delay:1s">🌻</div>
+<div class="balloon" style="left:85%;animation-delay:4s">🌸🌼🌻</div>
+
+  <div class="container">
+
+    <div class="decoracion d1">🌸</div>
+    <div class="decoracion d2">🧡</div>
+    <div class="decoracion d3">🌼</div>
+    <div class="decoracion d4">🌺</div>
+	  <div class="decoracion d5">🌸</div>
+    <div class="decoracion d6">🧡</div>
+    <div class="decoracion d7">🌼</div>
+    <div class="decoracion d8">🌺</div>
+
+
+    <div class="contenido">
+	<div class="divider"></div>
+ <h1>✨ ANGIE ✨</h1>
+ 	<div class="divider"></div>
+
+      <div class="mensaje">
+        <p>Con mucha alegría te invito a celebrar mi cumpleaños, un día muy especial lleno de color, música y diversión 🎉</p>
+      </div>
+
+      <div class="info">
+        <p>📅 <span class="destacado">6 de junio</span></p>
+        <p>🕓 <span class="destacado">4:00 PM</span></p>
+        <p>📍 <span class="destacado">Jardín Aitana</span></p>
+		
+		 <a class="btn maps" href="https://maps.google.com/?q=Jardín+Aitana+Ecatepec" target="_blank">
+        Ver Ubicación del jardin 
+    </a>
+
+   <p>por favor confirma tu asistencia</p>
+
+    <div class="section">
+
+</div>
+
+
+<a href="https://wa.me/5215535312645?text=Confirmo%20mi%20asistencia%20a%20la%20fiesta%20de%20ANGIE">
+<button class="btn whatsapp">Confirmar a Angie</button>
+</a>
+
+    <div class="top">
+	<img src="1.png" style="width: 100%; height: auto"alt="D">
+      
+    </div>
+	<p>¡Te esperamos! ✨</p>
+
+      </div>
